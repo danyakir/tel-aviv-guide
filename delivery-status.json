@@ -3,20 +3,19 @@
   "weekend_end": "2026-12-12",
   "events": 30,
   "categories": {
-    "daytime": 4,
-    "party": 23,
-    "show": 3
+    "daytime": 3,
+    "party": 20,
+    "show": 7
   },
   "sources": [
-    "Airdrop",
     "Bonire",
     "Levontin 7",
-    "Secret Tel Aviv Community",
+    "Secret Tel Aviv Live Music",
     "Secret Tel Aviv Parties",
     "Teder",
     "Tel Aviv Municipality"
   ],
-  "friday_evening_parties": 6,
-  "sent_at_utc": "2026-12-03T19:26:07.703548+00:00",
-  "workflow_run": "https://github.com/danyakir/tel-aviv-guide/actions/runs/47184742480"
+  "friday_evening_parties": 9,
+  "sent_at_utc": "2026-12-10T07:28:49.782716+00:00",
+  "workflow_run": "https://github.com/danyakir/tel-aviv-guide/actions/runs/48495869473"
 }
